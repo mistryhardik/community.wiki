@@ -1,6 +1,6 @@
 ## Welcome to the ms-workshops wiki!
 
-****Links
+**Links**
 * [Workshop checklist](https://github.com/mistryhardik/ms-workshops/wiki/Checklist)
 * [ASP.NET Core WebApi Containerization](https://github.com/mistryhardik/ms-workshops/wiki/ASP.NET-Core-WebAPI-Containerization)
 
